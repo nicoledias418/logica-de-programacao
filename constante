@@ -1,0 +1,9 @@
+let { soma, num1, num2 } = soma;
+A = Number(prompt("Digite um numero inteiro"));
+b = Number(prompt("Digite um número inteiro"));
+
+soma = num1 + num2;
+alert(soma);
+document.writeln(soma);
+
+
